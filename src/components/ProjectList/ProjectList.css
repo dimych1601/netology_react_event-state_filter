@@ -1,0 +1,17 @@
+.project-list {
+  column-count: 3;
+  column-gap: 16px;
+}
+
+.project-item {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 16px;
+  box-sizing: border-box;
+}
+
+.project-img {
+  width:100%;
+  height:auto;
+  display:block;
+}

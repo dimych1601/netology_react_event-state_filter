@@ -1,0 +1,26 @@
+.toolbar {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  justify-content: center;
+}
+
+.toolbar-btn {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  background: #ffffff00;
+  color: black;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.toolbar-btn:hover {
+  background: rgba(56, 56, 56, 0.54);
+  color: #ffffff;
+}
+
+.toolbar-btn.active {
+  background: #393939de;
+  color: white;
+  border-color: #393939de;
+}
